@@ -1,0 +1,26 @@
+{
+  "service-registry.yaml": {
+    "url": "https://raw.githubusercontent.com/ga4gh/ga4gh-service-registry/8c45be52940db92c2fa1cd821519c271c22b1c4c/service-registry.yaml",
+    "tag": "1.0.0",
+    "commit": "8c45be52940db92c2fa1cd821519c271c22b1c4c",
+    "sha256": "5b16cc51f969bf7452db2b60d7de60febf29044d80946aafae68ef03e2aeabf9"
+  },
+  "service-registry.LICENSE": {
+    "url": "https://raw.githubusercontent.com/ga4gh/ga4gh-service-registry/8c45be52940db92c2fa1cd821519c271c22b1c4c/LICENSE",
+    "tag": "1.0.0",
+    "commit": "8c45be52940db92c2fa1cd821519c271c22b1c4c",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "service-info.yaml": {
+    "url": "https://raw.githubusercontent.com/ga4gh/ga4gh-service-info/daa4014a27545376415882a1ef17cf9fc4ae6a05/service-info.yaml",
+    "tag": "v1.0.0",
+    "commit": "daa4014a27545376415882a1ef17cf9fc4ae6a05",
+    "sha256": "743c549d599d36197a06d18493f62d3c3cf6f7a242c5ebec9e341f95b10dad3b"
+  },
+  "service-info.LICENSE": {
+    "url": "https://raw.githubusercontent.com/ga4gh/ga4gh-service-info/daa4014a27545376415882a1ef17cf9fc4ae6a05/LICENSE",
+    "tag": "v1.0.0",
+    "commit": "daa4014a27545376415882a1ef17cf9fc4ae6a05",
+    "sha256": "bfceb43e3c7c8664c32e5d6beb829c9bea43f5ac1848b0481ea80b47c1e6eeb6"
+  }
+}

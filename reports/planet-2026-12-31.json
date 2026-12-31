@@ -1,0 +1,416 @@
+{
+  "base_url": "https://registry.ga4gh.org/v1",
+  "checks": [
+    {
+      "category": "core",
+      "detail": "HTTP status and response schema conform",
+      "evidence": {
+        "http_status": 200
+      },
+      "id": "service_info.schema",
+      "status": "PASS"
+    },
+    {
+      "category": "core",
+      "detail": "Response violates pinned schema",
+      "evidence": {
+        "errors": [
+          {
+            "constraint": "format",
+            "format": "uri",
+            "path": "/0/contactUrl",
+            "schema_path": "/items/allOf/0/properties/contactUrl/format"
+          },
+          {
+            "constraint": "format",
+            "format": "uri",
+            "path": "/15/contactUrl",
+            "schema_path": "/items/allOf/0/properties/contactUrl/format"
+          },
+          {
+            "constraint": "format",
+            "format": "uri",
+            "path": "/16/contactUrl",
+            "schema_path": "/items/allOf/0/properties/contactUrl/format"
+          },
+          {
+            "constraint": "format",
+            "format": "uri",
+            "path": "/19/documentationUrl",
+            "schema_path": "/items/allOf/0/properties/documentationUrl/format"
+          },
+          {
+            "constraint": "format",
+            "format": "uri",
+            "path": "/35/contactUrl",
+            "schema_path": "/items/allOf/0/properties/contactUrl/format"
+          },
+          {
+            "constraint": "format",
+            "format": "uri",
+            "path": "/35/documentationUrl",
+            "schema_path": "/items/allOf/0/properties/documentationUrl/format"
+          }
+        ],
+        "http_status": 200
+      },
+      "id": "services.schema",
+      "status": "FAIL"
+    },
+    {
+      "category": "core",
+      "detail": "HTTP status and response schema conform",
+      "evidence": {
+        "http_status": 200
+      },
+      "id": "types.schema",
+      "status": "PASS"
+    },
+    {
+      "category": "core",
+      "detail": "Direct registry service type must be org.ga4gh:service-registry:1.0.0",
+      "evidence": {},
+      "id": "service_info.type",
+      "status": "PASS"
+    },
+    {
+      "category": "core",
+      "detail": "Service identifiers must be unique",
+      "evidence": {
+        "services": 36,
+        "unique_ids": 36
+      },
+      "id": "services.unique_ids",
+      "status": "PASS"
+    },
+    {
+      "category": "core",
+      "detail": "HTTP status and response schema conform",
+      "evidence": {
+        "http_status": 200
+      },
+      "id": "lookup.0.schema",
+      "status": "PASS"
+    },
+    {
+      "category": "core",
+      "detail": "Lookup must return the requested service ID",
+      "evidence": {},
+      "id": "lookup.0.identity",
+      "status": "PASS"
+    },
+    {
+      "category": "advisory",
+      "detail": "Lookup and list type should agree; concurrent updates may explain drift",
+      "evidence": {},
+      "id": "lookup.0.type_consistency",
+      "status": "PASS"
+    },
+    {
+      "category": "core",
+      "detail": "Response violates pinned schema",
+      "evidence": {
+        "errors": [
+          {
+            "constraint": "format",
+            "format": "uri",
+            "path": "/contactUrl",
+            "schema_path": "/allOf/0/properties/contactUrl/format"
+          }
+        ],
+        "http_status": 200
+      },
+      "id": "lookup.1.schema",
+      "status": "FAIL"
+    },
+    {
+      "category": "core",
+      "detail": "Lookup must return the requested service ID",
+      "evidence": {},
+      "id": "lookup.1.identity",
+      "status": "PASS"
+    },
+    {
+      "category": "advisory",
+      "detail": "Lookup and list type should agree; concurrent updates may explain drift",
+      "evidence": {},
+      "id": "lookup.1.type_consistency",
+      "status": "PASS"
+    },
+    {
+      "category": "core",
+      "detail": "ID conflicts with a path segment or reserved route",
+      "evidence": {},
+      "id": "lookup.2",
+      "status": "SKIP"
+    },
+    {
+      "category": "core",
+      "detail": "HTTP status and response schema conform",
+      "evidence": {
+        "http_status": 200
+      },
+      "id": "lookup.3.schema",
+      "status": "PASS"
+    },
+    {
+      "category": "core",
+      "detail": "Lookup must return the requested service ID",
+      "evidence": {},
+      "id": "lookup.3.identity",
+      "status": "PASS"
+    },
+    {
+      "category": "advisory",
+      "detail": "Lookup and list type should agree; concurrent updates may explain drift",
+      "evidence": {},
+      "id": "lookup.3.type_consistency",
+      "status": "PASS"
+    },
+    {
+      "category": "core",
+      "detail": "HTTP status and response schema conform",
+      "evidence": {
+        "http_status": 200
+      },
+      "id": "lookup.4.schema",
+      "status": "PASS"
+    },
+    {
+      "category": "core",
+      "detail": "Lookup must return the requested service ID",
+      "evidence": {},
+      "id": "lookup.4.identity",
+      "status": "PASS"
+    },
+    {
+      "category": "advisory",
+      "detail": "Lookup and list type should agree; concurrent updates may explain drift",
+      "evidence": {},
+      "id": "lookup.4.type_consistency",
+      "status": "PASS"
+    },
+    {
+      "category": "core",
+      "detail": "Advertised service types must be distinct",
+      "evidence": {
+        "advertised": 13,
+        "distinct": 13
+      },
+      "id": "types.distinct",
+      "status": "PASS"
+    },
+    {
+      "category": "core",
+      "detail": "Response violates pinned schema",
+      "evidence": {
+        "errors": [
+          {
+            "constraint": "format",
+            "format": "uri",
+            "path": "/0/contactUrl",
+            "schema_path": "/items/allOf/0/properties/contactUrl/format"
+          },
+          {
+            "constraint": "format",
+            "format": "uri",
+            "path": "/15/contactUrl",
+            "schema_path": "/items/allOf/0/properties/contactUrl/format"
+          },
+          {
+            "constraint": "format",
+            "format": "uri",
+            "path": "/16/contactUrl",
+            "schema_path": "/items/allOf/0/properties/contactUrl/format"
+          },
+          {
+            "constraint": "format",
+            "format": "uri",
+            "path": "/19/documentationUrl",
+            "schema_path": "/items/allOf/0/properties/documentationUrl/format"
+          },
+          {
+            "constraint": "format",
+            "format": "uri",
+            "path": "/35/contactUrl",
+            "schema_path": "/items/allOf/0/properties/contactUrl/format"
+          },
+          {
+            "constraint": "format",
+            "format": "uri",
+            "path": "/35/documentationUrl",
+            "schema_path": "/items/allOf/0/properties/documentationUrl/format"
+          }
+        ],
+        "http_status": 200
+      },
+      "id": "types.repeat.services",
+      "status": "FAIL"
+    },
+    {
+      "category": "core",
+      "detail": "HTTP status and response schema conform",
+      "evidence": {
+        "http_status": 200
+      },
+      "id": "types.repeat.types",
+      "status": "PASS"
+    },
+    {
+      "category": "core",
+      "detail": "Stable mismatch: advertised types differ from exposed services",
+      "evidence": {
+        "advertised": 13,
+        "advertised_only_count": 3,
+        "advertised_only_ga4gh": [
+          [
+            "org.ga4gh",
+            "drs",
+            "1.1.0"
+          ],
+          [
+            "org.ga4gh",
+            "htsget",
+            "1.2.0"
+          ],
+          [
+            "org.ga4gh",
+            "refget",
+            "1.0.0"
+          ]
+        ],
+        "observed": 10,
+        "observed_only_count": 0,
+        "observed_only_ga4gh": []
+      },
+      "id": "types.coverage",
+      "status": "FAIL"
+    },
+    {
+      "category": "core",
+      "detail": "Response violates pinned schema",
+      "evidence": {
+        "errors": [
+          {
+            "constraint": "required",
+            "missing": [
+              "title"
+            ],
+            "path": "/",
+            "schema_path": "/required"
+          }
+        ],
+        "http_status": 404
+      },
+      "id": "missing_id.schema",
+      "status": "FAIL"
+    },
+    {
+      "category": "extension",
+      "detail": "Response violates pinned schema",
+      "evidence": {
+        "errors": [
+          {
+            "constraint": "format",
+            "format": "uri",
+            "path": "/0/documentationUrl",
+            "schema_path": "/items/allOf/0/properties/documentationUrl/format"
+          }
+        ],
+        "http_status": 200
+      },
+      "id": "planet.filter.0.schema",
+      "status": "FAIL"
+    },
+    {
+      "category": "extension",
+      "detail": "Filtered IDs/types match the unfiltered snapshot",
+      "evidence": {
+        "actual": 12,
+        "expected": 12
+      },
+      "id": "planet.filter.0.matches",
+      "status": "PASS"
+    },
+    {
+      "category": "extension",
+      "detail": "HTTP status and response schema conform",
+      "evidence": {
+        "http_status": 200
+      },
+      "id": "planet.filter.1.schema",
+      "status": "PASS"
+    },
+    {
+      "category": "extension",
+      "detail": "Filtered IDs/types match the unfiltered snapshot",
+      "evidence": {
+        "actual": 0,
+        "expected": 0
+      },
+      "id": "planet.filter.1.matches",
+      "status": "PASS"
+    }
+  ],
+  "counts": {
+    "advisory": {
+      "FAIL": 0,
+      "PASS": 4,
+      "SKIP": 0,
+      "UNAVAILABLE": 0
+    },
+    "core": {
+      "FAIL": 5,
+      "PASS": 13,
+      "SKIP": 1,
+      "UNAVAILABLE": 0
+    },
+    "extension": {
+      "FAIL": 1,
+      "PASS": 3,
+      "SKIP": 0,
+      "UNAVAILABLE": 0
+    }
+  },
+  "direct_registry": true,
+  "finished_at": "2026-12-31T00:23:59.456582+00:00",
+  "max_lookups": 5,
+  "outcome": "FAIL",
+  "profile": "planet",
+  "report_version": 1,
+  "requests": 12,
+  "specifications": {
+    "service-info.LICENSE": {
+      "commit": "daa4014a27545376415882a1ef17cf9fc4ae6a05",
+      "sha256": "bfceb43e3c7c8664c32e5d6beb829c9bea43f5ac1848b0481ea80b47c1e6eeb6",
+      "tag": "v1.0.0",
+      "url": "https://raw.githubusercontent.com/ga4gh/ga4gh-service-info/daa4014a27545376415882a1ef17cf9fc4ae6a05/LICENSE"
+    },
+    "service-info.yaml": {
+      "commit": "daa4014a27545376415882a1ef17cf9fc4ae6a05",
+      "sha256": "743c549d599d36197a06d18493f62d3c3cf6f7a242c5ebec9e341f95b10dad3b",
+      "tag": "v1.0.0",
+      "url": "https://raw.githubusercontent.com/ga4gh/ga4gh-service-info/daa4014a27545376415882a1ef17cf9fc4ae6a05/service-info.yaml"
+    },
+    "service-registry.LICENSE": {
+      "commit": "8c45be52940db92c2fa1cd821519c271c22b1c4c",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "tag": "1.0.0",
+      "url": "https://raw.githubusercontent.com/ga4gh/ga4gh-service-registry/8c45be52940db92c2fa1cd821519c271c22b1c4c/LICENSE"
+    },
+    "service-registry.yaml": {
+      "commit": "8c45be52940db92c2fa1cd821519c271c22b1c4c",
+      "sha256": "5b16cc51f969bf7452db2b60d7de60febf29044d80946aafae68ef03e2aeabf9",
+      "tag": "1.0.0",
+      "url": "https://raw.githubusercontent.com/ga4gh/ga4gh-service-registry/8c45be52940db92c2fa1cd821519c271c22b1c4c/service-registry.yaml"
+    }
+  },
+  "started_at": "2026-12-31T00:23:34.951925+00:00",
+  "tool_version": "0.1.0",
+  "transport": {
+    "authenticated": false,
+    "max_requests": 25,
+    "max_response_bytes": 5000000,
+    "socket_timeout_seconds": 10
+  }
+}
